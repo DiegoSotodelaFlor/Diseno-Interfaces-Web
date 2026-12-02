@@ -1,0 +1,30 @@
+
+body {
+    font-family: Arial, sans-serif;
+    width: 90%;
+    margin: 70px auto;
+}
+
+h1 {
+    margin-bottom: 55px;
+}
+
+.cuadricula {
+    display: grid;
+    gap: 5px;
+}
+
+.elemento {
+    height: 35px;
+    background-color: rgb(122, 122, 45);
+    color: white;
+    text-align: center;
+    font-size: 25px;
+}
+
+.span-12 { grid-column: span 12; }
+.span-6 { grid-column: span 6; }
+.span-4 { grid-column: span 4; }
+.span-3 { grid-column: span 3; }
+.span-2 { grid-column: span 2; }
+.span-1 { grid-column: span 1; }

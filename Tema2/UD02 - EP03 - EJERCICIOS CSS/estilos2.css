@@ -1,0 +1,6 @@
+.caja{
+    padding: 10px;
+    border: 10px dashed blue;
+    outline: thick dotted green;
+    margin: 30px;
+}

@@ -1,0 +1,11 @@
+.lista {
+  list-style: none;
+  color: blue;
+  font-family: Arial, sans-serif;
+  word-spacing: normal;
+}
+
+.lista li::before {
+  content: "\1F63B";
+  margin-right: 10px;
+}

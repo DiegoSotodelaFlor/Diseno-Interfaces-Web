@@ -1,0 +1,9 @@
+.pantalla-log{
+    height: 120px;
+    width: 350px;
+    overflow: auto;
+    background-color: #0d1117;
+    color: chartreuse;
+    text-indent: 15px;
+    white-space: nowrap;
+}

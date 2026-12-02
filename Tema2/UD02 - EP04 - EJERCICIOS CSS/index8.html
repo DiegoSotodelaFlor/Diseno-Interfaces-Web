@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type="text/css" href="estilos8.css" />
+    <title>Cafetería Rápida</title>
+</head>
+<body>
+    <div class="carta">
+        <h1>Cafetería Mágica</h1>
+        
+        <p class="especial"> Café espresso (Especialidad)</p>
+        <p class="postre"> Tarta al microoondas</p>
+        <p class="postre">Donut instantáneo</p>
+         <!-- El div es hijo directo de .carta, pero el <p> de dentro es nieto de .carta.
+             Consecuencias:
+             - Regla 2 (.carta > p): no le afecta, porque no es hijo directo de .carta (su padre es el div).
+             - Regla 3 (.especial ~ .postre): no le afecta, porque ~ solo funciona entre hermanos
+               (mismo padre) y este <p> tiene como padre al div.reserva, no a .carta.
+             - Solo hereda fuente Arial y color gris de la regla 1.
+             Efecto: la galleta se ve como texto gris normal, sin negrita, sin padding y sin línea -->
+        <div class="reserva">
+            <p class="postre"> Galleta efervescente</p>
+        </div>
+    </div>
+</body>
+</html>

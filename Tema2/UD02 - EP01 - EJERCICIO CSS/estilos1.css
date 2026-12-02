@@ -1,0 +1,65 @@
+p+p{
+    color:green;
+}
+
+.text-indent{
+    text-indent: 30px;
+}
+
+.text-align{
+    text-align: right;
+}
+
+.text-decoration{
+    text-decoration: solid;
+}
+
+.letter-spacing{
+    letter-spacing: 3px;
+}
+
+.word-spacing{
+    word-spacing: 10px;
+}
+
+.text-transform{
+    text-transform: uppercase;
+}
+
+.line-height{
+    line-height: 70px;
+}
+
+.table1 td{
+    height: 100px;
+    border: 1px solid grey;
+}
+
+.a{
+    vertical-align: top; 
+}
+
+.b{
+    vertical-align: middle;
+}
+
+.c{
+    vertical-align: bottom;
+}
+
+.tabla2{
+    border-top: 1px green dashed ;
+    border-right: 3px green solid;
+    border-bottom: 1px color blue solid;
+    border-left: 1px color blue solid;
+    border-collapse: collapse;
+}
+
+.tabla2 td{
+    border-top: 1px blue solid ;
+    border-right: 1px blue solid;
+    border-bottom: 1px color blue solid;
+    border-left: 1px color blue solid;
+    width: 50px;
+    height: 25px;
+}

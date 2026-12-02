@@ -1,0 +1,34 @@
+.contenedor {
+    display: grid;
+    grid-template-columns: 12% 45% 24% 19%;
+    grid-template-rows: 115px 140px 55px 45px 45px 40px 95px;
+    gap: 8px;
+}
+
+.contenedor > * {
+    border: 2px solid grey;
+    border-radius: 5px;
+    padding: 4px 6px;
+}
+
+.item4 {
+    grid-column: 4;
+    grid-row: 1 / span 7;
+}
+
+.item5, .item7 {
+    grid-row: span 2;
+}
+
+.item6 {
+    grid-column: 2;
+    grid-row: 2 / span 5;
+}
+
+.item10, .item11 {
+    grid-row: span 2;
+}
+
+.item12 {
+    grid-column: span 3;
+}

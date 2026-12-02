@@ -1,0 +1,8 @@
+.container {
+    margin: 0 auto;
+    width: 90%;
+    max-width: 1200px;
+    background-color: aqua;
+    border: 10px blue solid;
+    line-height: 75% ;
+}

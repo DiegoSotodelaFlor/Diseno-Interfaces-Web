@@ -1,0 +1,51 @@
+.contenedor {
+    background-color: grey;
+    display:flex;
+    justify-content: space-around;
+    height: 200px;
+    align-items: stretch;
+
+
+}
+
+
+
+
+.item {
+    color: white;
+    font-size: 26px;
+    text-align: center;
+    line-height: 50px;
+    margin:  10px;
+}
+
+
+
+
+.item-1 {
+    background-color: midnightblue;
+}
+
+
+
+
+.item-2 {
+    background-color: blue;
+}
+
+
+
+
+.item-3 {
+    background-color: royalblue;
+}
+
+
+
+
+.item-4 {
+    background-color: skyblue;
+    align-self: flex-end;
+}
+
+

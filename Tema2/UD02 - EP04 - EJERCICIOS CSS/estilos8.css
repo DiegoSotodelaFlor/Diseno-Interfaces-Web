@@ -1,0 +1,22 @@
+/* 1. HERENCIA: estilos del contenedor padre .carta */
+.carta {                              /* Selector de clase: elige el div con class="carta" */
+    font-family: Arial, sans-serif;   /* Fuente Arial (o sans-serif de respaldo); se HEREDA por todos los descendientes */
+    color: #4a4a4a;                   /* Color texto; lo HEREDAN h1, p, div.reserva y el p interno */
+    background-color: #fdf6ec;        /* Color fondo; NO se hereda (propiedad de caja), solo pinta este div */
+    padding: 20px;                    /* Espaciado interior entre el borde de la carta y su contenido */
+    width: 80%;                       /* Ancho = 80%  */
+    max-width: 450px;                 /* Tope: nunca supera los 450px de ancho */
+    margin: 30px auto;                /* 30px de margen, "auto" a los lados centra la carta */
+}                                     /* Fin de la regla 1 */
+
+/* 2. HIJO DIRECTO (>): solo los p que cuelgan directamente de .carta */
+.carta > p {                          /* Elige los p hijos directos de .carta (especial y los dos postre); no el p dentro de .reserva */
+    padding: 8px;                     /* Espacio interior de 8px en los 4 lados de cada línea de la carta */
+    border-bottom: 1px dashed #dcaa7d;/* Borde solo inferior: 1px de grosor, discontinuo, color marrón  */
+}                                     /* Fin de la regla 2 */
+
+/* 3. HERMANOS POSTERIORES (~): .postre que vienen después de .especial con el mismo padre */
+.especial ~ .postre {                 /* Elige los .postre hermanos posteriores de .especial; el de .reserva queda fuera (otro padre) */
+    color: #d81b60;                   /* Color texto; sobrescribe el gris heredado */
+    font-weight: bold;                /* Texto en negrita */
+}                                     /* Fin de la regla 3 */
